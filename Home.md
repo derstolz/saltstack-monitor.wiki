@@ -36,3 +36,6 @@ Aggressive IP addresses, which is more active then others.
 
 2. If minion is available he will respond with generated events:
 ![](https://i.imgur.com/3oVpbzK.jpg)
+
+3. Master will print a report based on the received events. Use --push to block the most active IP addresses from those events:
+![](https://imgur.com/tGzU2aj)
