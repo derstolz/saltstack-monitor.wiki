@@ -30,3 +30,6 @@ Total number of events
 Unique IP addresses
 
 Aggressive IP addresses, which is more active then others.
+
+1. Ask minion for events:
+![](https://i.imgur.com/PgDKb9A.jpg)
