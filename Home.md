@@ -17,7 +17,7 @@ Master will collect them and take only those who have 'is_suspicious' flag set t
 <div align="center">
 <b>Host</b>: up or down
 
-Threat level: can be UNKNOWN / GREEN / YELLOW / RED 
+<b>Threat level</b>: can be UNKNOWN / GREEN / YELLOW / RED 
 
 CRITICAL means that your server had a heavy load in his last time. If you requested a short period of time, then it means that your server is probably under the siege.
 
@@ -27,11 +27,11 @@ GREEN means that host is reachable and responding with a low number of events.
 
 UNKNOWN means that your host is unreachable or your minion can not report back because of any reason.
 
-Total number of events
+<b>Total number of events</b>
 
-Unique IP addresses
+<b>Unique IP addresses</b>
 
-Aggressive IP addresses, which is more active then others.
+<b>Aggressive IP addresses, which is more active then others.</b>
 </div>
 
 1. Ask minion for events:
