@@ -39,3 +39,7 @@ Aggressive IP addresses, which is more active then others.
 
 3. Master will print a report based on the received events. Use --push to block the most active IP addresses from those events:
 ![](https://i.imgur.com/tGzU2aj.jpg)
+
+
+You can control a number of minions from the same master:
+![](https://i.imgur.com/vNpmiU4.jpg)
