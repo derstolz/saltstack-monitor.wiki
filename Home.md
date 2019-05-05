@@ -34,6 +34,7 @@ UNKNOWN means that your host is unreachable or your minion can not report back b
 <b>Aggressive IP addresses, which is more active then others.</b>
 </div>
 
+web-monitor lifecycle:
 1. Ask minion for events:
 ![](https://i.imgur.com/PgDKb9A.jpg)
 
