@@ -12,14 +12,21 @@ Each json is containing:
 2. Minion is responding with a list of events. 
 
 Master will collect them and take only those who have 'is_suspicious' flag set to true.
+
 3. Master will print a report about a minion with following info:
 Host up or down
 Threat level: can be UNKNOWN/GREEN/YELLOW/RED/
+
 CRITICAL means that your server had a heavy load in his last time. If you requested a short period of time, then it means that your server is probably under the siege.
+
 RED and YELLOW indicates that server has a lot of suspicious traffic but still not enough to mark is as CRITICAL.
+
 GREEN means that host is reachable and responding with a low number of events.
+
 UNKNOWN means that your host is unreachable or your minion can not report back because of any reason.
 
 Total number of events
+
 Unique IP addresses
+
 Aggressive IP addresses, which is more active then others.
