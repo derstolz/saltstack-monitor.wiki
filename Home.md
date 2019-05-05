@@ -15,7 +15,7 @@ Master will collect them and take only those who have 'is_suspicious' flag set t
 
 3. Master will print a report about his minion(s) with following info:
 <div align="center">
-Host up or down
+<b>Host</b>: up or down
 
 Threat level: can be UNKNOWN / GREEN / YELLOW / RED 
 
@@ -30,8 +30,9 @@ UNKNOWN means that your host is unreachable or your minion can not report back b
 Total number of events
 
 Unique IP addresses
-</div>
+
 Aggressive IP addresses, which is more active then others.
+</div>
 
 1. Ask minion for events:
 ![](https://i.imgur.com/PgDKb9A.jpg)
