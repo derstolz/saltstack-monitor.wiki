@@ -33,3 +33,6 @@ Aggressive IP addresses, which is more active then others.
 
 1. Ask minion for events:
 ![](https://i.imgur.com/PgDKb9A.jpg)
+
+2. If minion is available he will respond with generated events:
+![](https://i.imgur.com/3oVpbzK.jpg)
