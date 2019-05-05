@@ -8,7 +8,7 @@ Each json is containing:
 3. "request" - request record, 'as is'
 4. "response" - response from server
 5. "useragent" - user-agent which was used in this request
-6. "is_suspicious" - flag that indicates that request was matched by the minion's filter
+6. "is_suspicious" - flag that indicates that request was matched by the minion's threat filter
 2. Minion is responding with a list of events. 
 
 Master will collect them and take only those who have 'is_suspicious' flag set to true.
