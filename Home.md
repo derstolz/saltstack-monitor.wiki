@@ -14,7 +14,9 @@ Each json is containing:
 Master will collect them and take only those who have 'is_suspicious' flag set to true.
 
 3. Master will print a report about his minion(s) with following info:
+
 Host up or down
+
 Threat level: can be UNKNOWN / GREEN / YELLOW / RED 
 
 CRITICAL means that your server had a heavy load in his last time. If you requested a short period of time, then it means that your server is probably under the siege.
