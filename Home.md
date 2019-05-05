@@ -38,4 +38,4 @@ Aggressive IP addresses, which is more active then others.
 ![](https://i.imgur.com/3oVpbzK.jpg)
 
 3. Master will print a report based on the received events. Use --push to block the most active IP addresses from those events:
-![](https://imgur.com/tGzU2aj)
+![](https://i.imgur.com/tGzU2aj.jpg)
