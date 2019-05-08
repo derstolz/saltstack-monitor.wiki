@@ -1,6 +1,7 @@
 Saltstack master is a server that is waiting for the connections from his minion(s). Before they can communicate - master should accept a minion key and authorize them. After key-pairing, communication is becoming encrypted and a minion is starting to wait for the command to run.
 
 minion lifecycle:
+
 a) Master is asking his minion(s) to collect nginx/apache2 logs, analyze them for the 'threat-markers' and return a list of json objects. 
 Each json is containing:
 1. "source" - source IP address
