@@ -17,7 +17,7 @@ Master will collect them and take only those who have 'is_suspicious' flag set t
 <div align="center">
 <b>Host</b>: up or down
 
-<b>Threat level</b>: can be UNKNOWN / GREEN / YELLOW / RED 
+<b>Threat level</b>: can be UNKNOWN / GREEN / YELLOW / RED / CRITICAL
 
 CRITICAL means that your server had a heavy load in his last time. If you requested a short period of time, then it means that your server is probably under the siege.
 
