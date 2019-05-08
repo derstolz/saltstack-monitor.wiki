@@ -1,7 +1,7 @@
 Saltstack master is a server that is waiting for the connections from his minion(s). Before they can communicate - master should accept a minion key and authorize them. After key-pairing, communication is becoming encrypted and a minion is starting to wait for the command to run.
 
-web-monitor lifecycle:
-1. Master is asking his minion(s) to collect nginx/apache2 logs, analyze them for the 'threat-markers' and return a list of json objects. 
+minion lifecycle:
+a) Master is asking his minion(s) to collect nginx/apache2 logs, analyze them for the 'threat-markers' and return a list of json objects. 
 Each json is containing:
 1. "source" - source IP address
 2. "date" - request date
@@ -9,11 +9,13 @@ Each json is containing:
 4. "response" - response from server
 5. "useragent" - user-agent which was used in this request
 6. "is_suspicious" - flag that indicates that request was matched by the minion's threat filter
-2. Minion is responding with a list of events. 
+b) Minion is responding with a list of events. 
 
-Master will collect them and take only those who have 'is_suspicious' flag set to true.
+master lifecycle:
 
-3. Master will print a report about his minion(s) with following info:
+a) Master will collect them and take only those who have 'is_suspicious' flag set to true.
+
+b) Master will print a report about his minion(s) with following info:
 <div align="center">
 <b>Host</b>: up or down
 
@@ -28,10 +30,11 @@ GREEN means that host is reachable and responding with a low number of events.
 UNKNOWN means that your host is unreachable or your minion can not report back because of any reason.
 
 <b>Total number of events</b>
-
+All events collected by the master
 <b>Unique IP addresses</b>
-
-<b>Aggressive IP addresses, which is more active then others.</b>
+Unique and marked IP addresses.
+<b>Aggressive IP addresses
+Those is more active then others. An address is marked as aggressive if he has more then 100 hits</b>
 </div>
 
 web-monitor lifecycle:
